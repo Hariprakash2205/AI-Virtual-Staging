@@ -1,0 +1,8 @@
+ai_env/
+*.dylib
+*.so
+*.bin
+*.pt
+*.safetensors
+__pycache__/
+*.pyc

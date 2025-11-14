@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+torch
+diffusers
+transformers
+safetensors
+opencv-python
+Pillow
